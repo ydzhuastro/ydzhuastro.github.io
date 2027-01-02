@@ -5004,6 +5004,15 @@ a.badge-black:focus, a.badge-black.focus {
   color: #533f03;
 }
 
+.email-outage {
+  color: #fff;
+  background-color: #b91026;
+  border-color: #b91026;
+}
+.email-outage .alert-link {
+  color: inherit;
+}
+
 .alert-danger {
   color: #721c24;
   background-color: #f8d7da;
